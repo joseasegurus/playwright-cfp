@@ -1,0 +1,31 @@
+[
+    {
+        "testName": "datos correctos",
+        "username":"user",
+        "password": "pass",
+        "validate": "Pass",
+        "result": "Ok"
+    },
+    {
+        "testName": "password incorrecta",
+        "username":"user",
+        "password": "pass2",
+        "validate": "Pass",
+        "result": "Failed"
+    },
+    {
+        "testName": "usuario incorrecto",
+        "username":"user2",
+        "password": "pass",
+        "validate": "Pass",
+        "result": "Failed"
+    },
+    {
+        "testName": "password vacia",
+        "username":"user2",
+        "password": "",
+        "validate": "NotPass",
+        "result": "Failed"
+    }
+
+]

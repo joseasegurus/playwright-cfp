@@ -1,0 +1,17 @@
+[
+    {
+        "date":"2025-09-06",
+        "amount":"1500",
+        "description":"descripcion"
+    },
+	{
+        "date":"2025-09-06",
+        "amount":"1501",
+        "description":"descripcion1"
+    },    
+    {
+        "date":"2025-09-06",
+        "amount":"1502",
+        "description":"descripcion2"
+    }
+]
